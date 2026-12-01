@@ -1,3 +1,6 @@
+## [0.59.1]
+- Stability
+
 ## [0.59.0]
 
 - Added room- and managed-agent-scoped REST clients for files, datasets, SQLite, services, routes, feeds, storage, sessions, scheduled tasks, queues, and toolkits.
