@@ -1,3 +1,6 @@
+## [0.59.3]
+- Stability
+
 ## [0.59.2]
 - Stability
 
