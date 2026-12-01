@@ -1,3 +1,13 @@
+## [0.59.0]
+
+- Added room- and managed-agent-scoped REST clients for files, datasets, SQLite, services, routes, feeds, storage, sessions, scheduled tasks, queues, and toolkits.
+- Added validated mailbox email submission models and APIs for sending messages, inspecting deliveries, and reading delivery events.
+- Added typed toolkit invocation over SSE and WebSockets, including streamed input/output and structured errors.
+- Added HTTP room-data support for dataset and SQLite operations with Arrow streaming and multipart transfers.
+- Added service telemetry retrieval and scheduled-script status, error-code, and diagnostic models.
+- Added CLI support for HTTP toolkit discovery and invocation, mailbox sending and route management, service logs/traces/metrics, and scheduled-script diagnostics.
+- Removed unscoped top-level file access. Use the `files` property on a room or managed-agent client.
+
 ## [0.58.2]
 - Updated Python `list_versions` to transparently fetch paginated dataset histories while preserving oldest-to-newest results and supporting older servers.
 
