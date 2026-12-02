@@ -1,3 +1,22 @@
+## [0.59.4]
+- Added Draft 2020-12 managed-agent tool-schema validation with local-reference support and the `referencing` dependency (`>=0.35.1,<1`).
+- Added queue webhook creation returning an expiring, send-only callback credential scoped to the current room and queue.
+- Added authenticated participant identity metadata to room presence objects.
+- Added read-only dataset SQL queries requiring explicit table references and grant validation.
+- Added toolkit debug requests, structured toolkit errors, validation content, scheduled-script diagnostics, and richer CLI diagnostics.
+- Added reconnect-time token providers that obtain fresh authorization for every connection attempt.
+- Added bounded worker-backed synchronous and asynchronous regular-expression searches with input, item, and execution limits.
+- Added structured content imports and results, caller context, schema diagnostics, and 120-second execution limits for managed Python tools.
+- Added short-lived OpenAI realtime client credentials for WebSocket and WebRTC connections.
+- Improved OpenAI Responses tool schema handling, MCP approval routing, streaming tool execution, and native PDF/image attachments.
+- Improved Anthropic handling of native PDF and supported image attachments.
+- Added scoped Firecrawl queue callbacks with validated URLs, expiring credentials, and removal of hard-coded callback endpoints.
+- Hardened Twilio media downloads to the configured API origin and prevented credentials from following cross-origin redirects.
+- Hardened generated contact-form SMTP with certificate and hostname verification.
+- Hardened dataset Excel exports against formula and URL injection.
+- Improved webhook verification to authenticate transmitted payload bytes and environment-provided secrets.
+- Scrubbed proxy credentials from persisted agent messages and reduced sensitive provider diagnostics.
+
 ## [0.59.3]
 - Stability
 
