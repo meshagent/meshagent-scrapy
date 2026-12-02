@@ -1,3 +1,6 @@
+## [0.59.5]
+- Stability
+
 ## [0.59.4]
 - Added Draft 2020-12 managed-agent tool-schema validation with local-reference support and the `referencing` dependency (`>=0.35.1,<1`).
 - Added queue webhook creation returning an expiring, send-only callback credential scoped to the current room and queue.
