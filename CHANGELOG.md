@@ -1,3 +1,7 @@
+## [0.59.10]
+- Updated OpenTelemetry logging integration to use public APIs and support OpenTelemetry 1.46+.
+- Added OpenTelemetry logging instrumentation (`>=0.67b0,<1`) and updated the OTLP HTTP exporter requirement to `>=1.46,<2`.
+
 ## [0.59.9]
 - Stability
 
