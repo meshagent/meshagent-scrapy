@@ -1,3 +1,8 @@
+## [0.60.2]
+- Added room-scoped managed-agent models, room toolkit validation, room-aware agent operations, and readiness status reporting.
+- Added `--room` support to agent CLI operations and deployment manifests, including validation, provisioning, updates, and reconciliation waiting.
+- Added GPT Image 2.6 pricing and separate image-tool usage extraction for HTTP, streaming, Responses API, and websocket flows.
+
 ## [0.60.1]
 - Updated OpenTelemetry logging integration to public APIs; upgraded `opentelemetry-exporter-otlp-proto-http` to `>=1.46,<2` and added `opentelemetry-instrumentation-logging` `>=0.67b0,<1`.
 - Added HTTP room toolkit transport support with native content handling and packed-content fallback.
