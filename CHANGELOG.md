@@ -1,3 +1,11 @@
+## [0.60.1]
+- Updated OpenTelemetry logging integration to public APIs; upgraded `opentelemetry-exporter-otlp-proto-http` to `>=1.46,<2` and added `opentelemetry-instrumentation-logging` `>=0.67b0,<1`.
+- Added HTTP room toolkit transport support with native content handling and packed-content fallback.
+- Added project signup-offer creation and redemption APIs, billing commands, and setup-flow support for redeeming credits or opening card checkout.
+- Added declarative deployment support for services, files, sites, and versioned SQLite migrations, plus lifecycle scripts, deployment description, file synchronization, and the `meshagent run` command.
+- Added public website and SQLite todo-app creation focuses; the `web-app` focus now selects the SQLite todo app, while `webserver` selects the generic web app.
+- Added storage directory synchronization for room and managed-agent files.
+
 ## [0.60.0]
 - Stability
 
