@@ -1,3 +1,6 @@
+## [0.60.3]
+- Stability
+
 ## [0.60.2]
 - Added room-scoped managed-agent models, room toolkit validation, room-aware agent operations, and readiness status reporting.
 - Added `--room` support to agent CLI operations and deployment manifests, including validation, provisioning, updates, and reconciliation waiting.
