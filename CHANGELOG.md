@@ -1,3 +1,6 @@
+## [0.60.6]
+- Stability
+
 ## [0.60.5]
 - Stability
 
