@@ -1,3 +1,6 @@
+## [0.61.0]
+- Redesigned the interactive project-creation wizard to group related Python, JavaScript, TypeScript, React, .NET, and Dart/Flutter templates and preview the actual generated project documentation.
+
 ## [0.60.6]
 - Stability
 
