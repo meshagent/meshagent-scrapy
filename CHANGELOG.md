@@ -1,3 +1,8 @@
+## [0.61.1]
+- Added wildcard and effective-scope handling for service-account `run_as` credentials.
+- Added authenticated MeshAgent toolkit connections with canonical base-path validation.
+- Added toolkit scripting execution-limit annotations for memory and timeout configuration.
+
 ## [0.61.0]
 - Redesigned the interactive project-creation wizard to group related Python, JavaScript, TypeScript, React, .NET, and Dart/Flutter templates and preview the actual generated project documentation.
 
