@@ -1,3 +1,7 @@
+## [0.61.2]
+- Added an account-selection option to OAuth login and integrated it into the CLI setup wizard.
+- Updated Codex distribution smoke tooling to use `h2` 4.4.1 for gRPC-over-stdio validation.
+
 ## [0.61.1]
 - Added wildcard and effective-scope handling for service-account `run_as` credentials.
 - Added authenticated MeshAgent toolkit connections with canonical base-path validation.
