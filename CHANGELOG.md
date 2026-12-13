@@ -1,3 +1,6 @@
+## [0.61.3]
+- Removed Python dependency-preparation, doctest-packaging, and WASI test-archive tooling for Flocker Codex builds.
+
 ## [0.61.2]
 - Added an account-selection option to OAuth login and integrated it into the CLI setup wizard.
 - Updated Codex distribution smoke tooling to use `h2` 4.4.1 for gRPC-over-stdio validation.
