@@ -1,3 +1,6 @@
+## [0.61.4]
+- Stability
+
 ## [0.61.3]
 - Removed Python dependency-preparation, doctest-packaging, and WASI test-archive tooling for Flocker Codex builds.
 
