@@ -1,3 +1,7 @@
+## [0.61.5]
+- Unified Anthropic and OpenAI usage normalization and pricing, including cache lifetimes, audio and image token accounting, service tiers, fast-mode billing, and context-token calculation.
+- Added pricing metadata to model listings and expanded supported OpenAI and Grok models.
+
 ## [0.61.4]
 - Stability
 
