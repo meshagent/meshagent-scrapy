@@ -1,3 +1,7 @@
+## [0.62.0]
+- Added `room_pool_manager` and `network_admin` to Python project-role types and IAM CLI role parsing.
+- Added the `meshagent.room.pool` room annotation constant for room-pool placement requests.
+
 ## [0.61.5]
 - Unified Anthropic and OpenAI usage normalization and pricing, including cache lifetimes, audio and image token accounting, service tiers, fast-mode billing, and context-token calculation.
 - Added pricing metadata to model listings and expanded supported OpenAI and Grok models.
